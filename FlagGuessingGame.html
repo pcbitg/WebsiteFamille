@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Guess flags and countries in a 10-question quiz.">
+    <link rel="stylesheet" href="styles.css">
+    <title>Guess the flag | WebsiteFamille</title>
+    <script src="FlagGuessingGame.js" defer></script>
+  </head>
+  <body>
+    <main class="game-page">
+      <a class="back-link" href="index.html">← Home</a>
+      <header class="game-heading">
+        <p class="eyebrow">The geography challenge</p>
+        <h1>Guess the flag</h1>
+        <p>Answer 10 questions. Every round includes a country from the Americas, Europe, Asia, and Oceania.</p>
+      </header>
+
+      <section class="quiz-card" aria-label="Flag guessing quiz">
+        <div class="quiz-stats">
+          <span id="question-count">Question 1 of 10</span>
+          <span id="game-time">Time 0.0s</span>
+          <span id="game-score">Score 0</span>
+        </div>
+        <div id="quiz-content" class="quiz-content"></div>
+        <p class="scoring-note">Each correct answer is worth 100 points, plus up to 10 speed bonus points for answering within 10 seconds.</p>
+      </section>
+    </main>
+  </body>
+</html>
